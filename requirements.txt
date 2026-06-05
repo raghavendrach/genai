@@ -1,0 +1,10 @@
+langchain 
+langchain[google-genai]
+python-dotenv
+langchain[openai]
+langchain[groq]
+tiktoken
+langchain[community]
+faiss-cpu
+langchain-text-splitters
+langgraph
